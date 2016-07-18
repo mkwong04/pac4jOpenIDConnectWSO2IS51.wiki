@@ -46,8 +46,14 @@ https://ribbitupcoreos.southeastasia.cloudapp.azure.com:9445/oauth2/authorize?se
 
 http://localhost:9001/callback?client_name=Wso2OidcBasicProfileClient&code=363792c902c7bececee037c9e899de8c&state=w0suT1hpIAer7k7n-OXhmuyKrvscmAwFyosXqitidFs
 
-### Step 28: Pac4j callback handling pass the access code to Wso2OidcBasicProfileClient to process and redirect to the requested restricted resource url (/dashboard)
+* Pac4j call back locate the client and invoke getCredentials and getUserProfiles based on the access code (code=363792c902c7bececee037c9e899de8c) returned
+
+* the client make use of the access code, invoke WSO2 IS's /oauth2/token endpoint to obtain the token
+
+### Step 46: Pac4j callback handling pass redirect to the requested restricted resource url (/dashboard)
 
 303 See Others
 
 http://localhost:9001/dashboard
+
+* This time the profile is present and authorized, so forward to the requested resource.
