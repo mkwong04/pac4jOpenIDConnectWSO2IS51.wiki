@@ -50,6 +50,9 @@ Sequence Diagram:
 
 * the client make use of the access code, invoke WSO2 IS's /oauth2/token endpoint to obtain the token 
 
+Example: POST https://{WSO2 IS}/oauth2/token?{query}
+content-type: application/x-www-form-urlencoded
+
 Sample query
 
 `code=363792c902c7bececee037c9e899de8c&grant_type=authorization_code&client_secret=VSo5su1sBeVXQjWksbDOKexBTj4a&redirect_uri=http%3A%2F%2Flocalhost%3A9001%2Fcallback%3Fclient_name%3DWso2OidcBasicProfileClient&client_id=Id4JR1QApcBfzp5jDJ2vTI7InYUa`
